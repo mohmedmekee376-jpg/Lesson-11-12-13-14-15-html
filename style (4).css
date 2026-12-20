@@ -1,0 +1,156 @@
+body{
+  margin: 0;
+  padding: 0;
+  background-color: hwb(0 73% 26%);
+}
+.عنوان_رئيسي{
+  background-color: rgb(31, 104, 120);
+  text-align: center;
+  border: solid white 2px;
+  border-radius: 17px;
+  margin: 23px;
+  color: white;
+}
+.tcgeel{
+  font-size: 27px;
+  margin-bottom: 0;
+  font-weight: bold;
+}
+.mnaca{
+  font-size: 27px;
+  margin-top:  0;
+  margin-bottom: 0;
+  font-weight: bold;
+}
+.akml{
+  margin-top: 0;
+}
+.تسجيل_الدخول{
+  border: 2px solid white;
+  border-radius: 15px;
+  background-color: white;
+  margin: 7px;
+}
+.buinik{
+  text-align: right;
+  margin-bottom: 0;
+  margin-top: 0;
+  font-size:  17px;
+}
+.alasm{
+  text-align: right;
+  margin-top: 0;
+  margin-bottom: 0;
+  font-weight: bold;
+}
+.name{
+  text-align: right;
+  left: 170px;
+  width: 325px;
+  margin-left: 5px;
+}
+.albreed{
+  text-align: right;
+  margin-top: 20px;
+  margin-bottom: 0;
+  font-weight: bold;
+}
+.email{
+  text-align: left;
+  left: 170px;
+  width: 325px;
+  margin-left: 5px;
+}
+.rkm{
+  text-align: right;
+  margin-top: 20px;
+  margin-bottom: 0;
+  font-weight: bold;
+}
+.tel {
+  text-align: left;
+}
+.amr{
+  text-align: right;
+  margin-top: 20px;
+  margin-bottom: 0;
+  font-weight: bold;
+}
+.old{
+  text-align: left;
+  left: 170px;
+  width: 40px;
+  margin-left: 300px;
+  font-size: 20px;
+}
+.dula{
+  position: relative;
+  bottom: 65px;
+  left: 120px;
+  font-weight: bold;
+}
+.country{
+  position: absolute;
+  top: 470px;
+  left: 80px;
+  font-size: 20px;
+}
+.areeg{
+  margin-top: 0;
+  margin-bottom: 0;
+  font-weight: bold;
+  text-align: right;
+}
+.date{
+  font-size: 13px;
+  margin-bottom: 0;
+  margin-top: 0;
+  margin-left: 226px;
+} 
+.type{
+  text-align: right;
+  margin-top: 20px;
+  margin-bottom: 0;
+  font-weight: bold;
+}
+.month{
+  display: inline-blok;
+  text-align: right;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+.year{
+  display: inline-blok;
+  text-align: right;
+  margin-bottom: 0;
+  margin-top: 0;
+  position: relative;
+  right: 30px;
+  bottom: 22.5px;
+}
+.shroot{
+  text-align: right;
+  margin: 8px 12px 14px;
+  position: relative;
+  bottom :25px;
+  left: 37px;
+  font-weight: bold;
+}
+.shroot1{
+  position: relative;
+  bottom: 35px;
+  left: 120px;
+  bottom: 74px;
+}
+.takeed {
+  color:white ;
+  width: 90%;
+  background-color: rgb(31, 104, 120);
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 16px;
+  margin: 15 auto;
+  position: relative;
+  left: 13px;
+}
